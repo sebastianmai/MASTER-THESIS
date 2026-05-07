@@ -1,0 +1,22 @@
+services:
+  dev-container:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: dev-container
+    restart: unless-stopped
+    entrypoint: ["/app/entrypoint.sh"]
+    working_dir: /app/src
+    volumes:
+      - ./scripts/entrypoint-plot.sh:/app/entrypoint.sh
+      - ./src/:/app/src
+    ports:
+      - 6006:6006
+    shm_size: '32gb'
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]

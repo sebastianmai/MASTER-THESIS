@@ -1,0 +1,34 @@
+name: pre
+dependencies:
+  - python=3.9
+  - matplotlib
+  - numpy
+  - pandas
+  - h5py
+  - pyarrow
+  - pip
+  - pytables
+  - statsmodels
+  - pip:
+      - ruptures
+      - trompy
+      - antropy
+      - tsfel
+      - PyWavelets==1.3.0
+      - inspect4py
+      - xgboost
+      - torch==2.5.1
+      - torchvision
+      - torchaudio
+      - torchmetrics
+      - lightning
+      - tensorboard
+      - imblearn
+      - optuna
+      - optuna-dashboard
+      - joblib
+      - optuna-integration[pytorch_lightning]
+      - plotly
+      - kaleido
+      - sktime
+      - seaborn

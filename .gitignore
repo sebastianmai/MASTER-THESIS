@@ -1,0 +1,7 @@
+*__pycache__
+*docker-compose
+*docker-compose-*
+*/CLASSIFICATION/DATA*
+*/PREPROCESSING/UNPROCESSED_DATA*
+*/LOGS*
+*/TEST/
